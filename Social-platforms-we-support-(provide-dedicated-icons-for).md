@@ -2,6 +2,7 @@
 
 * Behance
 * Deviantart
+* Discord
 * Dribbble
 * Facebook
 * Github
@@ -25,7 +26,6 @@
 ## Social platforms for which we are currently designing custom icons
 
 * Devto
-* Discord
 * Google Scholar
 * Itch
 * Patreon
