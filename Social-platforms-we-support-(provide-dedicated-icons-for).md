@@ -1,33 +1,44 @@
 # Social platforms (that we provide dedicated icons for)
 
+* Apple Podcasts
 * Behance
-* Deviantart
+* DeviantArt
+* Devto
 * Discord
 * Dribbble
 * Facebook
+* Flickr
+* Google Scholar
 * Github
+* Github Pages
 * Gitlab
 * Instagram
+* Itch
 * Linkedin
 * Medium
 * Meetup
+* NPM
+* Patreon
 * Paypal
 * Pinterest
 * Quora
 * Reddit
+* RSS
+* Skillshare
 * Snapchat
 * Soundcloud
 * Spotify
+* StackOverflow
+* Steam
+* TikTok
 * Tumblr
+* Twitch
 * Twitter
+* Udemy
 * Vimeo
+* Wikipedia
 * Youtube
 
 ## Social platforms for which we are currently designing custom icons
 
-* Devto
-* Google Scholar
-* Itch
-* Patreon
 * ResearchGate
-* TikTok
