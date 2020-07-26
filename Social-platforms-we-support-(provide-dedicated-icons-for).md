@@ -8,10 +8,11 @@
 * Dribbble
 * Facebook
 * Flickr
-* Google Scholar
+* Giphy
 * Github
 * Github Pages
 * Gitlab
+* Google Scholar
 * Instagram
 * Itch
 * Linkedin
