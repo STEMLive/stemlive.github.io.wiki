@@ -1,45 +1,45 @@
 # Social platforms (that we provide dedicated icons for)
 
-* Apple Podcasts
-* Behance
-* DeviantArt
-* Devto
-* Discord
-* Dribbble
-* Facebook
-* Flickr
-* Giphy
-* Github
-* Github Pages
-* Gitlab
-* Google Scholar
-* Instagram
-* Itch
-* Linkedin
-* Medium
-* Meetup
-* NPM
-* Patreon
-* Paypal
-* Pinterest
-* Quora
-* Reddit
-* RSS
-* Skillshare
-* Snapchat
-* Soundcloud
-* Spotify
-* StackOverflow
-* Steam
-* TikTok
-* Tumblr
-* Twitch
-* Twitter
-* Udemy
-* Vimeo
-* Wikipedia
-* Youtube
+* Apple Podcasts (apple-podcasts)
+* Behance (behance)
+* DeviantArt (deviantart)
+* Devto (devto)
+* Discord (discord)
+* Dribbble (dribbble)
+* Facebook (facebook)
+* Flickr (flickr)
+* Giphy (giphy)
+* Github (github)
+* Github Pages (github-pages)
+* Gitlab (gitlab)
+* Google Scholar (google-scholar)
+* Instagram (instagram)
+* Itch (itch)
+* Linkedin (linkedin)
+* Medium (medium)
+* Meetup (meetup)
+* NPM (npm)
+* Patreon (patreon)
+* Paypal (paypal)
+* Pinterest (pinterest)
+* Quora (quora)
+* Reddit (reddit)
+* RSS (rss)
+* Skillshare (skillshare)
+* Snapchat (snapchat)
+* Soundcloud (soundcloud)
+* Spotify (spotify)
+* StackOverflow (stackoverflow)
+* Steam (steam)
+* TikTok (tiktok)
+* Tumblr (tumblr)
+* Twitch (twitch)
+* Twitter (twitter)
+* Udemy (udemy)
+* Vimeo (vimeo)
+* Wikipedia (wikipedia)
+* Youtube (youtube)
 
 ## Social platforms for which we are currently designing custom icons
 
-* ResearchGate
+* ResearchGate (researchgate)
